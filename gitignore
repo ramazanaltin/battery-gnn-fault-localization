@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# field data is downloaded from Zenodo, not stored in the repository
+Data & Code/
+Data__Code.rar
+*.rar
+*.zip
+predictions_*.npz
